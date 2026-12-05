@@ -1,0 +1,6 @@
+script: experiments/run_2d.py
+commands:
+  - python experiments/run_2d.py --dataset moons --epochs 500 --outdir runs/moons
+  - python experiments/run_2d.py --dataset double_well --epochs 500 --outdir runs/double_well
+  - python experiments/rq2_size_sweep.py --dataset moons --epochs 150 --outdir runs/size
+  - python experiments/rq35_steps_vs_quality.py --dataset moons --epochs 150 --outdir runs/steps

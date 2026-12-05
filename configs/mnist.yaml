@@ -1,0 +1,4 @@
+script: experiments/run_mnist.py
+commands:
+  - python experiments/run_mnist.py --arch mlp --hidden 1024 --tag _w1024 --epochs 150 --lr 1e-3 --n_train 8000 --n_gen 512 --ddpm_sample_steps 200 --outdir runs/mnist_mlp
+  - python experiments/run_mnist.py --arch unet --tag _cpu --epochs 10 --lr 1e-3 --n_train 4000 --n_gen 256 --fm_sample_steps 50 --ddpm_sample_steps 100 --outdir runs/mnist_unet

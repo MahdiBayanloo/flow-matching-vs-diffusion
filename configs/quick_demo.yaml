@@ -1,0 +1,9 @@
+# Reference parameters; CLI invocation below is authoritative.
+script: experiments/export_demo.py
+epochs: 60
+seed: 7
+n_samples_total: 4000
+hidden: 64
+depth: 3
+nfe: [20, 100, 200]
+command: python experiments/export_demo.py --epochs 60

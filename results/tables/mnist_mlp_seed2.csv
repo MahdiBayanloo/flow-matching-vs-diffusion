@@ -1,0 +1,3 @@
+method,arch,fid,nn_gen,nn_train
+FM,mlp,1166.506,26.8051,11.4201
+DDPM,mlp,39170.936,98.5501,11.4201

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the original course research and distinguish subsequent repository extensions."
+title: "Flow Matching vs. Diffusion: A Controlled Study of Generative Models"
+type: software
+authors:
+  - family-names: Bayanloo
+    given-names: Mahdi
+  - family-names: Ayeri
+    given-names: Ceren
+version: 0.1.0

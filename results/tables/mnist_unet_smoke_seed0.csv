@@ -1,0 +1,3 @@
+method,arch,fid,fid_floor,nn_gen,nn_train
+FM,unet_smoke_seed0,74.181,20.542,14.5681,11.3715
+DDPM,unet_smoke_seed0,753.901,20.542,17.7714,11.3715

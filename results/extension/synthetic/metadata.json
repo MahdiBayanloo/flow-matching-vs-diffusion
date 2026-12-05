@@ -1,0 +1,9 @@
+{
+  "source": "synthetic",
+  "epochs": 80,
+  "seed": 7,
+  "train_count": 6000,
+  "reference_count": 3000,
+  "histogram_bins": 36,
+  "pseudocount": 0.5
+}

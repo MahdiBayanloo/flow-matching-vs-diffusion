@@ -1,0 +1,3 @@
+method,arch,fid,fid_floor,nn_gen,nn_train
+FM,unet_cpu_seed0,42.073,6.317,14.8256,11.4515
+DDPM,unet_cpu_seed0,92.967,6.317,16.3131,11.4515
