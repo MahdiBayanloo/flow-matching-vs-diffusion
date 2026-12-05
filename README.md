@@ -6,7 +6,19 @@ PyTorch implementations of flow matching and denoising diffusion (DDPM), with sh
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C)](https://pytorch.org/) [![Tests](https://img.shields.io/badge/tests-pytest-informational)](tests/)
 
-**Explore:** [Interactive demo source](demo/index.html) · [Research notebooks](notebooks/) · [Results](results/) · [Mathematical notes](docs/mathematical_background.md) · [Reproduction guide](docs/reproducibility.md)
+## Launch the interactive demo
+
+[![Launch interactive demo](https://img.shields.io/badge/LAUNCH-INTERACTIVE%20DEMO-238636?style=for-the-badge&logo=github&logoColor=white)](https://mahdibayanloo.github.io/flow-matching-vs-diffusion/)
+
+[**Open the Generative Model Explorer →**](https://mahdibayanloo.github.io/flow-matching-vs-diffusion/)
+
+Compare Flow Matching and DDPM using real, precomputed model-generated trajectories. Select a dataset and sampling budget, then play or scrub through generation. No installation, account, or GPU required. The demo is hosted independently by this repository's GitHub Pages deployment.
+
+[![Example research results: two moons distributions — click to launch the interactive explorer](results/figures/2d_moons_seed0.png)](https://mahdibayanloo.github.io/flow-matching-vs-diffusion/)
+
+*Preview: original two-moons research figure, not a screenshot of the interactive explorer.*
+
+**Explore:** [Demo source](demo/) · [Research notebooks](notebooks/) · [Results](results/) · [Mathematical notes](docs/mathematical_background.md) · [Reproduction guide](docs/reproducibility.md)
 
 > Publication candidate: confirm joint authorship, course-material permissions and license before making this public. The original report is not distributed in this repository. Historical results are preserved; new experiments are clearly marked.
 
@@ -30,7 +42,7 @@ flowchart LR
 
 ### Synthetic distributions
 
-![Two moons: real data and generated samples](results/figures/2d_moons_seed0.png)
+[Original two-moons comparison figure](results/figures/2d_moons_seed0.png) (also shown in the clickable preview above).
 
 Sliced Wasserstein distance (SWD; lower is better), original seed-0 results:
 
@@ -62,7 +74,7 @@ These are Fréchet distances in a **self-trained MNIST feature space**, not stan
 
 ## Interactive demo — new follow-up
 
-Open `demo/index.html` locally after extracting the repository. It replays real PyTorch inference trajectories from independently trained small models (60 epochs, seed 7), with dataset, equal-NFE budget and sampling progress controls. No model downloads or backend are necessary. The demo is separate from the historical experiments.
+[Launch the browser demo](https://mahdibayanloo.github.io/flow-matching-vs-diffusion/), or open `demo/index.html` locally after extracting the repository. It replays real PyTorch inference trajectories from independently trained small models (60 epochs, seed 7), with dataset, equal-NFE budget and sampling progress controls. No model downloads or backend are necessary. The demo is separate from the historical experiments.
 
 ```bash
 python experiments/export_demo.py --epochs 60
