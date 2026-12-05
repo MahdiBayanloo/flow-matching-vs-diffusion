@@ -22,6 +22,20 @@ Compare Flow Matching and DDPM using real, precomputed model-generated trajector
 
 > Publication candidate: confirm joint authorship, course-material permissions and license before making this public. The original report is not distributed in this repository. Historical results are preserved; new experiments are clearly marked.
 
+## Research Extension: Biomolecular Generative Modelling
+
+This extension investigates topology-aware flow matching and score-based diffusion for molecular conformational distributions on the two-dimensional torus.
+
+- **Molecular system:** Alanine dipeptide (ACE–ALA–NME)
+- **Simulation engine:** OpenMM
+- **Force field:** Amber14 with explicit TIP3P solvent
+- **Generative methods:** Periodic flow matching and wrapped diffusion
+- **Evaluation:** Ramachandran distributions, free-energy landscapes and multi-seed statistical comparisons
+
+The mathematical implementation and synthetic validation tests are complete. Molecular dynamics experiments and molecular benchmark evaluation are pending.
+
+[Explore the molecular simulation extension](./alanine-torus-study/)
+
 ## Overview
 
 The project asks how the generative objective, backbone capacity and inference discretization influence sample fidelity. Flow matching learns a continuous velocity field and generates by integrating an ODE; DDPM learns to predict injected noise and generates by reversing a discrete diffusion process. Both use `net(x, t) → tensor shaped like x` and the same training loop.
