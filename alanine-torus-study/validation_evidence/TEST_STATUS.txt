@@ -1,0 +1,1 @@
+Five pytest unit tests passed. Three-seed synthetic smoke workflow completed. OpenMM unavailable; MD integration not run.
